@@ -1,11 +1,11 @@
-<p align='center'>
-  # Translator & Summarizer Agent
-</p>
+<h1 align="center">🌐📝 Translator & Summarizer Agent</h1>
+
 ## Overview
 The **TranslatorSummarizerEnsemble** is an ensemble-based agent that combines multiple **translation** and **summarization** pipelines.  
 It is designed to seamlessly switch between different language pairs for translation and also integrate summarization for text processing tasks.  
 
 ---
+
 
 ## Key Features
 - **Device Adaptability**  
